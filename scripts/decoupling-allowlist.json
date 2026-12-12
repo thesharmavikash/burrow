@@ -1,0 +1,57 @@
+[
+  {
+    "path": "tests/api/d1-atomicity.test.ts",
+    "pattern": "tenant",
+    "reason": "Test comments discussing tenant-scope trigger isolation"
+  },
+  {
+    "path": "tests/api/search-trash.test.ts",
+    "pattern": "organization",
+    "reason": "Test suite name referring to content organization (search, tags, trash)"
+  },
+  {
+    "path": "docs/plan/PLAN.md",
+    "pattern": "organization",
+    "reason": "Historical product plan section title referring to note organization"
+  },
+  {
+    "path": "docs/DATABASE_ADAPTER_PLAN.md",
+    "pattern": "tenant",
+    "reason": "Database architecture documentation describing tenant isolation invariants"
+  },
+  {
+    "path": "docs/MULTI_WORKSPACE_PROGRESS.md",
+    "pattern": "tenant",
+    "reason": "Progress checklist discussing multi-workspace and tenant scoping"
+  },
+  {
+    "path": "scripts/check-decoupling.mjs",
+    "pattern": ".*",
+    "reason": "Decoupling scanner script defining vocabulary terms and patterns"
+  },
+  {
+    "path": "tests/unit/check-decoupling.test.ts",
+    "pattern": ".*",
+    "reason": "Unit tests verifying decoupling guard behavior with forbidden vocabulary fixtures"
+  },
+  {
+    "path": "docs/plugin-architecture/PLAN.md",
+    "pattern": ".*",
+    "reason": "Plugin architecture implementation plan documenting downstream consumer integration and decoupling constraints"
+  },
+  {
+    "path": "docs/plugin-architecture/PROGRESS.md",
+    "pattern": ".*",
+    "reason": "Plugin architecture implementation progress log tracking downstream branch status"
+  },
+  {
+    "path": "docs/plugin-architecture/DECISIONS.md",
+    "pattern": ".*",
+    "reason": "Plugin architecture decision log recording licensing, tenancy topology, and trust model assumptions"
+  },
+  {
+    "path": "docs/plugin-architecture/AUDIT.md",
+    "pattern": ".*",
+    "reason": "Plugin architecture feasibility audit summarizing baseline decoupling and seam findings"
+  }
+]

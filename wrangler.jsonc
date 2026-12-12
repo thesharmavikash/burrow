@@ -1,0 +1,42 @@
+{
+  "name": "burrow",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-01-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist/web",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "burrow",
+      "migrations_dir": "migrations","database_id": "b751ed09-7507-4414-9769-bafa022e4a62"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "burrow-files","preview_bucket_name": "burrow-files"
+    }
+  ],
+  "env": {
+    "demo": {
+      "name": "burrow-demo",
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "burrow-demo",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "r2_buckets": [
+        {
+          "binding": "FILES",
+          "bucket_name": "burrow-demo-files"
+        }
+      ]
+    }
+  }
+}
